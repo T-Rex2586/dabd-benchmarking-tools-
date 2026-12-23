@@ -1,0 +1,4 @@
+tool,total_records,expected_records,failed_records,missing_experiments,unexpected_experiments,duplicate_rows,status,issues
+pandas,60,60,0,0,0,0,success,
+polars,60,60,0,0,0,0,success,
+dask,60,60,0,0,0,0,success,
